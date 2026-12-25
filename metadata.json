@@ -1,0 +1,6 @@
+{
+  "name": "Vivekanand College — Chhatrapati Sambhajinagar",
+  "description": "Futuristic 3D holographic digital experience and official-inspired showcase for Vivekanand Arts, Sardar Dalipsingh Commerce and Science College, Chhatrapati Sambhajinagar (Aurangabad), Maharashtra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
